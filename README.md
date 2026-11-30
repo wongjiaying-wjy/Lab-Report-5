@@ -51,7 +51,7 @@ The sidebar displays the main information about the pretrained model:
 - **Device:** CPU-based processing.
 - **Input Size:** 3 × 224 × 224 RGB tensor.
 
-![Model Information](image/model_info.png)
+![Model Information](images/interface.png)
 
 ### 2. Image Input
 
