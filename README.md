@@ -19,7 +19,7 @@ The application allows users to upload an image or capture a photo using a webca
 
 The application runs entirely on the CPU without requiring a GPU or additional model training.
 
-![Application Interface](image/interface.png)
+![Application Interface](images/interface.png)
 
 ## 🧠 Model Information
 
@@ -59,8 +59,8 @@ The application provides two image input methods:
 
 | Input Method | Description | Screenshot |
 |---|---|---|
-| Upload Image | Upload an image in JPG, JPEG or PNG format. | <img src="image/upload_image.png" width="400"> |
-| Use Webcam | Capture an image directly using a webcam. | <img src="image/webcam.png" width="400"> |
+| Upload Image | Upload an image in JPG, JPEG or PNG format. | <img src="images/upload_image.png" width="400"> |
+| Use Webcam | Capture an image directly using a webcam. | <img src="images/webcam.png" width="400"> |
 
 The selected image is converted into RGB format and displayed together with its original image dimensions.
 
@@ -74,7 +74,7 @@ The results display three main outputs:
 - **Prediction Confidence:** The probability of the highest predicted class, expressed as a percentage.
 - **Processing Time:** The time required for image preprocessing and model inference on the CPU, measured in milliseconds.
 
-![Classification Results](image/classification.png)
+![Classification Results](images/classification.png)
 
 ### 4. Top-5 Predictions
 
@@ -88,7 +88,7 @@ The five classes with the highest probabilities are displayed in a table.
 
 Progress bars are included in the probability column to provide a clearer visual comparison between the predicted classes.
 
-![Top-5 Predictions](image/predictions.png)
+![Top-5 Predictions](images/predictions.png)
 
 ### 5. Prediction Probability Visualisation
 
@@ -98,7 +98,7 @@ The horizontal axis represents the predicted classes, while the vertical axis re
 
 A taller bar indicates a higher predicted probability for the corresponding class.
 
-![Prediction Probabilities](image/prediction_probabilities.png)
+![Prediction Probabilities](images/prediction_probabilities.png)
 
 ### 6. Image Classification Process
 
@@ -106,7 +106,7 @@ The application includes an expandable section that explains the image classific
 
 It also displays the preprocessed tensor shape and the total probability covered by the top-5 predictions.
 
-![Image Classification Process](image/process.png)
+![Image Classification Process](images/process.png)
 
 ---
 
@@ -179,7 +179,7 @@ Lab-Report-5/
 ├── requirements.txt
 ├── README.md
 │
-└── image/
+└── images/
     ├── classification.png
     ├── interface.png
     ├── prediction_probabilities.png
