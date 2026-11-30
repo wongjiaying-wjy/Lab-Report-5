@@ -5,7 +5,7 @@
 
 **SD24048 WONG JIA YING**
 
-🌐 **Live Application:** [Insert Streamlit deployment link]
+🌐 **Live Application:** (https://wongjiaying-wjy-lab-report-5-sd24048-lab5-rshvmh.streamlit.app/)
 
 💻 **Source Code:** [Insert GitHub repository link]
 
