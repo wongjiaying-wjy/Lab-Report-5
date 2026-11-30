@@ -19,6 +19,8 @@ The application allows users to upload an image or capture a photo using a webca
 
 The application runs entirely on the CPU without requiring a GPU or additional model training.
 
+![Application Interface](image/interface.png)
+
 ## 🧠 Model Information
 
 | Parameter | Description |
@@ -51,20 +53,16 @@ The sidebar displays the main information about the pretrained model:
 - **Device:** CPU-based processing.
 - **Input Size:** 3 × 224 × 224 RGB tensor.
 
-![Model Information](images/interface.png)
-
 ### 2. Image Input
 
 The application provides two image input methods:
 
-| Input Method | Description |
-|---|---|
-| Upload Image | Upload an image in JPG, JPEG or PNG format |
-| Use Webcam | Capture an image directly using a webcam |
+| Input Method | Description | Screenshot |
+|---|---|---|
+| Upload Image | Upload an image in JPG, JPEG or PNG format. | <img src="image/upload_image.png" width="400"> |
+| Use Webcam | Capture an image directly using a webcam. | <img src="image/webcam.png" width="400"> |
 
 The selected image is converted into RGB format and displayed together with its original image dimensions.
-
-![Image Input](image/image_input.png)
 
 ### 3. Classification Results
 
@@ -76,7 +74,7 @@ The results display three main outputs:
 - **Prediction Confidence:** The probability of the highest predicted class, expressed as a percentage.
 - **Processing Time:** The time required for image preprocessing and model inference on the CPU, measured in milliseconds.
 
-![Classification Results](image/classification_results.png)
+![Classification Results](image/classification.png)
 
 ### 4. Top-5 Predictions
 
@@ -90,7 +88,7 @@ The five classes with the highest probabilities are displayed in a table.
 
 Progress bars are included in the probability column to provide a clearer visual comparison between the predicted classes.
 
-![Top-5 Predictions](image/top5_predictions.png)
+![Top-5 Predictions](image/predictions.png)
 
 ### 5. Prediction Probability Visualisation
 
@@ -100,7 +98,7 @@ The horizontal axis represents the predicted classes, while the vertical axis re
 
 A taller bar indicates a higher predicted probability for the corresponding class.
 
-![Prediction Probabilities](image/prediction_chart.png)
+![Prediction Probabilities](image/prediction_probabilities.png)
 
 ### 6. Image Classification Process
 
@@ -108,7 +106,7 @@ The application includes an expandable section that explains the image classific
 
 It also displays the preprocessed tensor shape and the total probability covered by the top-5 predictions.
 
-![Classification Process](image/process_path.png)
+![Image Classification Process](image/process.png)
 
 ---
 
@@ -117,8 +115,8 @@ It also displays the preprocessed tensor shape and the total probability covered
 The pretrained ResNet18 model recognises images by extracting meaningful visual features from numerical pixel data.
 
 - **High Prediction Confidence:** Indicates that the model assigns a high probability to a particular image category.
-- **Low Prediction Confidence:** Indicates that the model is less certain about its prediction.
-- **Similar Prediction Probabilities:** Indicate that the image may contain visual features shared by several categories.
+- **Low Prediction Confidence:** Indicates that the model assigns a lower probability to its predicted category.
+- **Similar Prediction Probabilities:** May indicate that the image contains visual features shared by several categories.
 - **Processing Time:** Indicates the time required to preprocess and classify the image using the CPU.
 
 The classification results depend on image quality, lighting conditions, object appearance, background complexity and the available ImageNet categories.
@@ -182,12 +180,13 @@ Lab-Report-5/
 ├── README.md
 │
 └── image/
-    ├── model_info.png
-    ├── image_input.png
-    ├── classification_results.png
-    ├── top5_predictions.png
-    ├── prediction_chart.png
-    └── process_path.png
+    ├── classification.png
+    ├── interface.png
+    ├── prediction_probabilities.png
+    ├── predictions.png
+    ├── process.png
+    ├── upload_image.png
+    └── webcam.png
 ```
 
 ## 🛠️ Built With
@@ -207,6 +206,6 @@ The application performs inference without additional model training or gradient
 
 The model is cached using `@st.cache_resource` to avoid repeatedly loading the pretrained weights.
 
-The computational cost mainly depends on the model architecture, image preprocessing and CPU performance. The application displays the preprocessing and inference time in milliseconds to demonstrate its computational efficiency.
+The computational cost mainly depends on the model architecture, image preprocessing and CPU performance. The application displays the preprocessing and inference time in milliseconds.
 
 ---
